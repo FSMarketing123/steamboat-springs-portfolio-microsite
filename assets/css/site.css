@@ -555,9 +555,9 @@ footer{background:var(--foot);color:#fff;padding:clamp(56px,6vw,80px) 0}
 @media (min-width:761px) and (max-width:1000px){.hero-foot{flex-direction:column;gap:6px;text-align:center;padding:0 70px}.hero-foot .sep{display:none}}
 #properties{scroll-margin-top:76px}
 
-/* Hero lockup: 1.5x (640px to 960px wide) */
-.lockup{width:clamp(435px,66vw,960px);gap:clamp(12px,1.72vw,25px)}
-.lk-tiles{gap:clamp(12px,1.8vw,24px)}
+/* Hero lockup size */
+.lockup{width:clamp(400px,58vw,840px);gap:clamp(11px,1.5vw,22px)}
+.lk-tiles{gap:clamp(11px,1.58vw,21px)}
 @media (max-width:760px){.lockup{width:min(100vw - 32px,630px);gap:10px}.lk-tiles{gap:10px}}
 
 /* Hero hotel cards: green glass, 70% tint over the blurred photo, lit top edge */
